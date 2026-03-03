@@ -1,0 +1,14 @@
+{
+    "ReadOperatorBarCosts": {
+        "recognition": "OCR",
+        "expected": ["\\d+"],
+        "roi": [0, 600, 1280, 120],
+        "replace": [
+            ["O", "0"],
+            ["o", "0"],
+            ["l", "1"],
+            ["I", "1"]
+        ],
+        "action": "DoNothing"
+    }
+}

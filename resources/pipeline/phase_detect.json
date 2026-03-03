@@ -1,0 +1,57 @@
+{
+    "DetectBattleActive": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/battle_pause_btn.png"],
+        "roi": [1150, 0, 130, 60],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    },
+
+    "DetectBattlePaused": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/battle_resume_btn.png"],
+        "roi": [1150, 0, 130, 60],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    },
+
+    "DetectBattleResult": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/battle_result.png"],
+        "roi": [400, 200, 500, 100],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    },
+
+    "DetectSquadSelect": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/squad_select.png"],
+        "roi": [0, 0, 300, 60],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    },
+
+    "DetectCCContractSelect": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/cc_contract.png"],
+        "roi": [0, 0, 400, 80],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    },
+
+    "DetectMapSelect": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/map_select.png"],
+        "roi": [0, 0, 300, 60],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    },
+
+    "DetectMainMenu": {
+        "recognition": "TemplateMatch",
+        "template": ["phases/main_menu.png"],
+        "roi": [0, 0, 200, 80],
+        "threshold": 0.7,
+        "action": "DoNothing"
+    }
+}

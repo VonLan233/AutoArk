@@ -1,0 +1,53 @@
+{
+    "ReadDP": {
+        "recognition": "OCR",
+        "expected": ["\\d+"],
+        "roi": [25, 645, 120, 40],
+        "replace": [
+            ["O", "0"],
+            ["o", "0"],
+            ["l", "1"],
+            ["I", "1"]
+        ],
+        "action": "DoNothing"
+    },
+
+    "ReadHP": {
+        "recognition": "OCR",
+        "expected": ["\\d+"],
+        "roi": [200, 18, 70, 35],
+        "replace": [
+            ["O", "0"],
+            ["o", "0"],
+            ["l", "1"],
+            ["I", "1"]
+        ],
+        "action": "DoNothing"
+    },
+
+    "ReadKillCount": {
+        "recognition": "OCR",
+        "expected": ["\\d+/\\d+"],
+        "roi": [680, 18, 130, 35],
+        "replace": [
+            ["O", "0"],
+            ["o", "0"],
+            ["l", "1"],
+            ["I", "1"]
+        ],
+        "action": "DoNothing"
+    },
+
+    "ReadOperatorCost": {
+        "recognition": "OCR",
+        "expected": ["\\d+"],
+        "roi": [0, 560, 1280, 60],
+        "replace": [
+            ["O", "0"],
+            ["o", "0"],
+            ["l", "1"],
+            ["I", "1"]
+        ],
+        "action": "DoNothing"
+    }
+}

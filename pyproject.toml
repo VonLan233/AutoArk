@@ -1,0 +1,39 @@
+[project]
+name = "autoark"
+version = "0.1.0"
+description = "LLM-driven Arknights automation powered by MAA Framework"
+requires-python = ">=3.10"
+dependencies = [
+    "MaaFw>=5.7.0",
+    "pydantic>=2.0",
+    "numpy",
+    "Pillow",
+    "loguru",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+llm = [
+    "openai>=1.0",
+    "anthropic>=0.20",
+]
+local = [
+    "vllm",
+]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[project.scripts]
+autoark = "autoark.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/autoark"]
+
+[tool.ruff]
+line-length = 100
